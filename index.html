@@ -135,6 +135,84 @@
   }
   .insta:hover{background:#eff6fd}
 
+  /* 상단 추천 링크 · 오늘의 소품샵 */
+  .featured{
+    padding:14px 12px 4px;
+  }
+  .feat-card{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:14px;
+    border-radius:18px;
+    background:linear-gradient(135deg,#e3effb 0%,#fff6e6 100%);
+    border:1.5px dashed var(--dash);
+    box-shadow:0 4px 14px rgba(60,85,120,.08);
+    text-decoration:none;
+    color:var(--navy);
+    transition:transform .15s ease, box-shadow .15s ease;
+  }
+  .feat-card:hover{
+    transform:translateY(-1px);
+    box-shadow:0 7px 18px rgba(60,85,120,.13);
+  }
+  .feat-ico{
+    flex:0 0 auto;
+    width:46px;
+    height:46px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:14px;
+    background:#fffdf7;
+    border:1px solid #cfe0ef;
+    font-size:23px;
+    line-height:1;
+  }
+  .feat-body{
+    flex:1 1 auto;
+    min-width:0;
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+  }
+  .feat-tag{
+    margin:0;
+    font-size:11px;
+    font-weight:800;
+    color:#2f74b7;
+    letter-spacing:.01em;
+    line-height:1.35;
+  }
+  .feat-title{
+    margin:2px 0 0;
+    font-size:18px;
+    font-weight:800;
+    letter-spacing:-.02em;
+    line-height:1.28;
+    color:var(--navy);
+  }
+  .feat-sub{
+    margin:3px 0 0;
+    font-size:12px;
+    color:#5b6e85;
+    letter-spacing:-.01em;
+    line-height:1.4;
+  }
+  .feat-go{
+    flex:0 0 auto;
+    width:30px;
+    height:30px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:999px;
+    background:var(--navy);
+    color:#fffdf6;
+    font-size:14px;
+    font-weight:700;
+  }
+
   /* 상품 카드 */
   .list{
     display:flex;
@@ -261,6 +339,8 @@
     .stamp{width:54px;height:66px;top:16px;right:18px}
     .plane{width:38px;height:38px;top:22px;left:20px}
     h1{font-size:29px}
+    .featured{padding:16px 16px 4px}
+    .feat-title{font-size:19px}
     .list{padding:18px 16px 6px}
     .item{grid-template-columns:122px minmax(0,1fr);gap:14px;padding:11px}
     .media{width:122px;height:122px}
@@ -304,6 +384,18 @@
     <p class="sub">동전지갑부터 손저울 · 지압 휴족시간 · 보조배터리까지</p>
     <a class="insta" href="https://www.instagram.com/p/DhPIf-0H5tk/" target="_blank" rel="noopener noreferrer">인스타 게시물 바로가기 <span aria-hidden="true">→</span></a>
   </header>
+
+  <section class="featured" aria-label="오늘의 소품샵 바로가기">
+    <a class="feat-card" href="https://minion.toss.im/FwDWQYVe" target="_blank" rel="noopener noreferrer">
+      <span class="feat-ico" aria-hidden="true">🛍️</span>
+      <span class="feat-body">
+        <span class="feat-tag">토스 미니앱 · NEW</span>
+        <span class="feat-title">오늘의 소품샵</span>
+        <span class="feat-sub">산리오 · 먼작귀 · 감성 소품 170종</span>
+      </span>
+      <span class="feat-go" aria-hidden="true">→</span>
+    </a>
+  </section>
 
   <section class="list" aria-label="일본 여행 꿀템 7선">
 
